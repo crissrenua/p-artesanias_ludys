@@ -6,86 +6,346 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <title>Productos</title>
+    <link rel="icon" href="./img/logo-dark.png" type="image/png">
 </head>
 
 <body>
-    <header class="header">
+
+    <!-- ENCABEZADO -->
+     <header class="header">
         <a href="index.html" class="logo-container">
-            <img src="/img/logo-dark.png" alt="Logo Artesanías Ludys" class="logo-icon">
+            <img src="./img/logo-dark.png" alt="Logo Artesanías Ludys" class="logo-icon">
             <span class="logo-text">Artesanías Ludys</span>
         </a>
 
         <nav class="nav">
-            <a href="index.html" class="nav-link active">Inicio</a>
-            <a href="productos.html" class="nav-link">Productos</a>
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="productos.html" class="nav-link active">Productos</a>
             <a href="blog.html" class="nav-link">Blog</a>
             <a href="historia.html" class="nav-link">Historia</a>
             <a href="contacto.html" class="nav-link">Contacto</a>
         </nav>
     </header>
 
-    <main class="catalogo-wrapper">
-        <header class="seccion-header">
-            <span>Nuestra Colección Completa</span>
-            <h1>Catálogo de Artesanías</h1>
-            <div class="linea-decorativa"></div>
-        </header>
 
-        <nav class="filtros-container">
-            <button class="filter-btn active">Todos</button>
-            <button class="filter-btn">Mochilas</button>
-            <button class="filter-btn">Accesorios</button>
-            <button class="filter-btn">Hogar</button>
-            <button class="filter-btn">Ofertas</button>
-        </nav>
+    <main>
 
-        <div class="grid-productos catalogo">
-            <article class="producto-card">
-                <div class="producto-img-wrapper">
-                    <img src="img/producto1.webp" alt="Mochila">
-                    <div class="badge">Más vendido</div>
-                </div>
-                <div class="producto-info">
-                    <h3>Mochila Wayúu Gala</h3>
-                    <p class="precio">$45.00</p>
-                    <a href="producto-detalle.html" class="btn-ver">Ver Detalles</a>
-                </div>
-            </article>
+        <!-- INTRODUCCIÓN -->
+        <section class="catalogo-intro" id="lineas-productos">
+            <span class="catalogo-etiqueta">Artesanías Ludys</span>
 
-            <article class="producto-card">
-                <div class="producto-img-wrapper">
-                    <img src="img/producto2.webp" alt="Collar">
-                </div>
-                <div class="producto-info">
-                    <h3>Collar de Semillas</h3>
-                    <p class="precio">$20.00</p>
-                    <a href="producto-detalle.html" class="btn-ver">Ver Detalles</a>
-                </div>
-            </article>
+            <h2>Encuentra una pieza especial</h2>
 
-            <article class="producto-card">
-                <div class="producto-img-wrapper">
-                    <img src="img/producto3.webp" alt="Vasija">
-                </div>
-                <div class="producto-info">
-                    <h3>Vasija de Barro</h3>
-                    <p class="precio">$30.00</p>
-                    <a href="producto-detalle.html" class="btn-ver">Ver Detalles</a>
-                </div>
-            </article>
+            <p>
+                Desde detalles que transforman tu hogar hasta accesorios que
+                expresan tu estilo, nuestras líneas reúnen creaciones artesanales
+                que conservan la esencia de nuestra tradición.
+            </p>
 
-            <article class="producto-card">
-                <div class="producto-img-wrapper">
-                    <img src="img/producto4.webp" alt="Hamaca">
+            <!-- NAVEGACIÓN ENTRE CATEGORÍAS -->
+            <nav class="categorias-nav" aria-label="Líneas de productos">
+                <a href="#linea-hogar">Línea Hogar</a>
+                <a href="#linea-moda">Moda Artesanal</a>
+                <a href="#linea-decoracion">Decoración Artesanal</a>
+            </nav>
+        </section>
+
+
+        <!-- LÍNEA HOGAR -->
+        <section class="linea-productos" id="linea-hogar">
+
+            <div class="linea-header">
+                <div class="linea-titulo">
+                    <span class="catalogo-etiqueta">Comodidad y tradición</span>
+                    <h2>Línea Hogar</h2>
                 </div>
-                <div class="producto-info">
-                    <h3>Hamaca Tejida Algodón</h3>
-                    <p class="precio">$85.00</p>
-                    <a href="producto-detalle.html" class="btn-ver">Ver Detalles</a>
+
+                <div class="linea-descripcion">
+                    <span class="linea-descripcion-detalle">La esencia de lo hecho a mano</span>
+                    <p>
+                        Creaciones que llenan tus espacios de armonía, color y calidez.
+                        Cada pieza está elaborada artesanalmente para darle personalidad
+                        a tu hogar y convertir cada rincón en un lugar especial.
+                    </p>
                 </div>
-            </article>
-        </div>
+            </div>
+
+            <div class="productos-grid">
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Cubre+camas"
+                            alt="Cubre camas artesanales" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cubre camas artesanales</h3>
+                        <p>
+                            Diseños exclusivos, elaborados a mano para aportar elegancia,
+                            color y personalidad a tu habitación. Disponibles en diferentes
+                            estilos y con posibilidad de personalización.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Pies+de+cama"
+                            alt="Pies de cama artesanales" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Pies de cama</h3>
+                        <p>
+                            Detalles tejidos que combinan textura, color y estilo para
+                            complementar la decoración de tu habitación.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Servilletas"
+                            alt="Servilletas artesanales" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Servilletas artesanales</h3>
+                        <p>
+                            Un toque de elegancia y calidez para vestir tu mesa,
+                            acompañar reuniones y hacer especiales tus momentos.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Centros+de+mesa"
+                            alt="Centros de mesa artesanales" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Centros de mesa</h3>
+                        <p>
+                            Piezas decorativas que aportan encanto y personalidad
+                            a comedores, salas y diferentes espacios del hogar.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Cojines" alt="Cojines artesanales"
+                            loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cojines artesanales</h3>
+                        <p>
+                            Combinan funcionalidad y belleza para crear ambientes
+                            acogedores, llenos de color y detalles únicos.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="linea-cierre">
+                <p>
+                    <strong>Artesanías Ludys: hogares con historia.</strong>
+                    Conservamos saberes ancestrales de San Jacinto y el talento
+                    de nuestras familias artesanas.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- LÍNEA MODA ARTESANAL -->
+        <section class="linea-productos linea-alternativa" id="linea-moda">
+
+            <div class="linea-header">
+                <div class="linea-titulo">
+                    <span class="catalogo-etiqueta">Identidad y estilo</span>
+                    <h2>Moda Artesanal</h2>
+                </div>
+
+                <div class="linea-descripcion">
+                    <span class="linea-descripcion-detalle">Tradición que llevas contigo</span>
+                    <p>
+                        Accesorios que unen tradición, creatividad y estilo.
+                        Cada creación refleja la riqueza de nuestras técnicas artesanales
+                        y la autenticidad de nuestra cultura.
+                    </p>
+                </div>
+            </div>
+
+            <div class="productos-grid">
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Mochilas" alt="Mochilas artesanales"
+                            loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Mochilas artesanales</h3>
+                        <p>
+                            Piezas llenas de color, tejidos y tradición. Accesorios
+                            funcionales y resistentes que expresan identidad cultural,
+                            con opciones personalizadas.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Bolsos" alt="Bolsos artesanales"
+                            loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Bolsos artesanales</h3>
+                        <p>
+                            Diseños originales con detalles tejidos a mano.
+                            Diferentes tamaños, colores y estilos para acompañarte
+                            en cada ocasión.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Reatas" alt="Reatas artesanales"
+                            loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Reatas artesanales</h3>
+                        <p>
+                            Accesorios para hombres y mujeres, elaborados manualmente
+                            con diseños exclusivos y variedad de colores.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Accesorios"
+                            alt="Accesorios artesanales personalizados" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Accesorios personalizados</h3>
+                        <p>
+                            Complementos creados a tu gusto, con detalles especiales
+                            que reflejan tu personalidad y estilo.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="linea-cierre">
+                <p>
+                    Lleva contigo una historia tejida con amor.
+                    Cada accesorio representa tradición, dedicación y autenticidad.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- LÍNEA DECORACIÓN -->
+        <section class="linea-productos" id="linea-decoracion">
+
+            <div class="linea-header">
+                <div class="linea-titulo">
+                    <span class="catalogo-etiqueta">Creatividad en cada detalle</span>
+                    <h2>Decoración Artesanal</h2>
+                </div>
+
+                <div class="linea-descripcion">
+                    <span class="linea-descripcion-detalle">Pequeños detalles, grandes historias</span>
+                    <p>
+                        Creaciones tejidas a mano que convierten los pequeños detalles
+                        en recuerdos especiales. Piezas llenas de color, imaginación
+                        y personalidad.
+                    </p>
+                </div>
+            </div>
+
+            <div class="productos-grid">
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Figuras+en+crochet"
+                            alt="Figuras decorativas tejidas en crochet" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Figuras en crochet</h3>
+                        <p>
+                            Personajes, animales y elementos de la naturaleza
+                            elaborados a mano. También realizamos creaciones
+                            personalizadas.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="producto-card">
+                    <div class="producto-imagen">
+                        <img src="https://placehold.co/800x650/E8DED0/69513D?text=Detalles+personalizados"
+                            alt="Detalles artesanales personalizados" loading="lazy">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Detalles personalizados</h3>
+                        <p>
+                            Creaciones especiales para regalos, celebraciones
+                            y ocasiones importantes. Diseñadas para sorprender
+                            y conservar momentos memorables.
+                        </p>
+                        <a href="contacto.html" class="producto-link">Consultar producto <span>→</span></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="linea-cierre">
+                <p>
+                    Detalles hechos a mano que llenan la vida de color.
+                    Cada creación tiene el encanto de lo auténtico.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- LLAMADO A LA ACCIÓN -->
+        <section class="catalogo-cta">
+            <span class="catalogo-etiqueta">Hecho con dedicación</span>
+
+            <h2>¿Buscas algo especial?</h2>
+
+            <p>
+                Cuéntanos qué tienes en mente. Podemos orientarte sobre nuestros
+                productos y las opciones de personalización disponibles.
+            </p>
+
+            <a href="contacto.html" class="catalogo-btn">
+                Contáctanos
+            </a>
+        </section>
+
     </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <p>© 2026 Artesanías Ludys. Tradición y creatividad hecha a mano.</p>
+    </footer>
+
+
 
 </body>
 
